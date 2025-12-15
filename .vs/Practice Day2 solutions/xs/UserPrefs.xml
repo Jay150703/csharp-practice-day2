@@ -1,0 +1,29 @@
+﻿<Properties StartupConfiguration="{01731FDC-B23D-479C-B2D3-90DFD2B0680B}|Default">
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Practice_220Day2 PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Practice Day2/DisplayResult.cs">
+    <Files>
+      <File FileName="Practice Day2/Program.cs" Line="17" Column="29" />
+      <File FileName="Practice Day2/DisplayResult.cs" Line="93" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Practice Day2 solutions" expanded="True">
+            <Node name="Practice Day2" expanded="True">
+              <Node name="DisplayResult.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+      <Pad Id="MonoDevelop.Debugger.WatchPad">
+        <State />
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>

@@ -1,0 +1,15 @@
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/bin/Debug/net7.0/Practice Day2
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/bin/Debug/net7.0/Practice Day2.deps.json
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/bin/Debug/net7.0/Practice Day2.runtimeconfig.json
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/bin/Debug/net7.0/Practice Day2.dll
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/bin/Debug/net7.0/Practice Day2.pdb
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.csproj.AssemblyReference.cache
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.AssemblyInfoInputs.cache
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.AssemblyInfo.cs
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.csproj.CoreCompileInputs.cache
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.dll
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/refint/Practice Day2.dll
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.pdb
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/Practice Day2.genruntimeconfig.cache
+/Users/jayanthi/Projects/Practice Day2 solutions/Practice Day2/obj/Debug/net7.0/ref/Practice Day2.dll
